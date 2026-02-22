@@ -1,0 +1,27 @@
+{
+  "id": "tactical-map",
+  "name": "Tactical Map",
+  "version": "1.0.0",
+  "description": "Generate KML files for tactical map annotations - markers, polygons, routes",
+  "entry": "./index.ts",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true,
+        "description": "Enable or disable the Tactical Map plugin"
+      },
+      "outputDir": {
+        "type": "string",
+        "description": "Custom directory for KML file output (default: ~/.opnamt/tactical-maps/)"
+      },
+      "defaultMapName": {
+        "type": "string",
+        "default": "Tactical Map",
+        "description": "Default name for exported maps"
+      }
+    }
+  }
+}

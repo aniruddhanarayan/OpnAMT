@@ -1,0 +1,14 @@
+{
+  "name": "@opnamt/slack",
+  "version": "2026.2.1",
+  "description": "Opnamt Slack channel plugin",
+  "type": "module",
+  "devDependencies": {
+    "opnamt": "workspace:*"
+  },
+  "opnamt": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@opnamt/google-gemini-cli-auth",
+  "version": "2026.2.1",
+  "description": "Opnamt Gemini CLI OAuth provider plugin",
+  "type": "module",
+  "devDependencies": {
+    "opnamt": "workspace:*"
+  },
+  "opnamt": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

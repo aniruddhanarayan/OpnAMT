@@ -1,0 +1,17 @@
+{
+  "name": "@opnamt/google-workspace",
+  "version": "2026.2.1",
+  "description": "Opnamt Google Workspace plugin - Calendar, Meet, and Gmail integration",
+  "type": "module",
+  "devDependencies": {
+    "opnamt": "workspace:*"
+  },
+  "dependencies": {
+    "google-auth-library": "^10.5.0"
+  },
+  "opnamt": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

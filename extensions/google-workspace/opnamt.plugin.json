@@ -1,0 +1,92 @@
+{
+  "id": "google-workspace",
+  "name": "Google Workspace",
+  "description": "Google Calendar (with Meet), Gmail integration for scheduling meetings and sending emails",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true,
+        "description": "Enable or disable the Google Workspace plugin"
+      },
+      "defaultAccount": {
+        "type": "string",
+        "description": "Default account ID to use"
+      },
+      "accounts": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean",
+              "default": true
+            },
+            "email": {
+              "type": "string",
+              "description": "Google account email"
+            },
+            "credentialsFile": {
+              "type": "string",
+              "description": "Path to OAuth credentials JSON file"
+            },
+            "serviceAccountFile": {
+              "type": "string",
+              "description": "Path to service account JSON file"
+            },
+            "refreshToken": {
+              "type": "string",
+              "description": "OAuth refresh token"
+            },
+            "clientId": {
+              "type": "string",
+              "description": "OAuth client ID"
+            },
+            "clientSecret": {
+              "type": "string",
+              "description": "OAuth client secret"
+            }
+          }
+        },
+        "description": "Google account configurations"
+      },
+      "calendar": {
+        "type": "object",
+        "properties": {
+          "enabled": {
+            "type": "boolean",
+            "default": true
+          },
+          "defaultMeetEnabled": {
+            "type": "boolean",
+            "default": false,
+            "description": "Add Google Meet link to events by default"
+          },
+          "defaultCalendarId": {
+            "type": "string",
+            "default": "primary",
+            "description": "Default calendar ID"
+          }
+        }
+      },
+      "gmail": {
+        "type": "object",
+        "properties": {
+          "enabled": {
+            "type": "boolean",
+            "default": true
+          },
+          "allowedRecipientDomains": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Restrict email recipients to specific domains (empty = allow all)"
+          }
+        }
+      }
+    }
+  }
+}

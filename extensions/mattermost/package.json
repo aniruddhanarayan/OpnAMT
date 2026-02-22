@@ -1,0 +1,28 @@
+{
+  "name": "@opnamt/mattermost",
+  "version": "2026.2.1",
+  "description": "Opnamt Mattermost channel plugin",
+  "type": "module",
+  "devDependencies": {
+    "opnamt": "workspace:*"
+  },
+  "opnamt": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "mattermost",
+      "label": "Mattermost",
+      "selectionLabel": "Mattermost (plugin)",
+      "docsPath": "/channels/mattermost",
+      "docsLabel": "mattermost",
+      "blurb": "self-hosted Slack-style chat; install the plugin to enable.",
+      "order": 65
+    },
+    "install": {
+      "npmSpec": "@opnamt/mattermost",
+      "localPath": "extensions/mattermost",
+      "defaultChoice": "npm"
+    }
+  }
+}

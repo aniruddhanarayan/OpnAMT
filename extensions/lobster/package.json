@@ -1,0 +1,14 @@
+{
+  "name": "@opnamt/lobster",
+  "version": "2026.2.1",
+  "description": "Lobster workflow tool plugin (typed pipelines + resumable approvals)",
+  "type": "module",
+  "devDependencies": {
+    "opnamt": "workspace:*"
+  },
+  "opnamt": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

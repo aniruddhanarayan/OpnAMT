@@ -1,0 +1,17 @@
+{
+  "name": "@opnamt/memory-core",
+  "version": "2026.2.1",
+  "description": "Opnamt core memory search plugin",
+  "type": "module",
+  "devDependencies": {
+    "opnamt": "workspace:*"
+  },
+  "peerDependencies": {
+    "opnamt": ">=2026.1.26"
+  },
+  "opnamt": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

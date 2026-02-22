@@ -1,0 +1,22 @@
+<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gateway-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer ring -->
+  <circle cx="60" cy="60" r="50" stroke="url(#gateway-gradient)" stroke-width="6" fill="none"/>
+  <!-- Center hub -->
+  <circle cx="60" cy="60" r="12" fill="url(#gateway-gradient)"/>
+  <!-- Connection nodes -->
+  <circle cx="60" cy="25" r="8" fill="url(#gateway-gradient)"/>
+  <circle cx="90" cy="60" r="8" fill="url(#gateway-gradient)"/>
+  <circle cx="60" cy="95" r="8" fill="url(#gateway-gradient)"/>
+  <circle cx="30" cy="60" r="8" fill="url(#gateway-gradient)"/>
+  <!-- Connection lines -->
+  <line x1="60" y1="33" x2="60" y2="48" stroke="url(#gateway-gradient)" stroke-width="4"/>
+  <line x1="82" y1="60" x2="72" y2="60" stroke="url(#gateway-gradient)" stroke-width="4"/>
+  <line x1="60" y1="72" x2="60" y2="87" stroke="url(#gateway-gradient)" stroke-width="4"/>
+  <line x1="38" y1="60" x2="48" y2="60" stroke="url(#gateway-gradient)" stroke-width="4"/>
+</svg>

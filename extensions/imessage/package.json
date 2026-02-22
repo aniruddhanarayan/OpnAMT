@@ -1,0 +1,14 @@
+{
+  "name": "@opnamt/imessage",
+  "version": "2026.2.1",
+  "description": "Opnamt iMessage channel plugin",
+  "type": "module",
+  "devDependencies": {
+    "opnamt": "workspace:*"
+  },
+  "opnamt": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
